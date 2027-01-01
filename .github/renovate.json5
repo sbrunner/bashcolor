@@ -18,6 +18,11 @@
       enabled: false,
       matchDepNames: ['python'],
     },
+    /** Pylint 4.2 requires Python >=3.11, but we still support Python 3.10 */
+    {
+      matchDepNames: ['pylint', 'pylint[spelling]'],
+      allowedVersions: '<4.2',
+    },
   ],
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
 }
