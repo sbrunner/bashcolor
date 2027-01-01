@@ -27,7 +27,7 @@ prospector = { version = "1.21.0", extras = ["with_bandit", "with_mypy", "with_p
 prospector-profile-duplicated = "1.12.0"
 prospector-profile-utils = "1.27.0"
 ruff = "0.17.8"
-pylint = "4.2.1"
+pylint = "4.1.5"
 
 [tool.poetry-dynamic-versioning]
 enable = true
